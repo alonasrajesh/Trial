@@ -1,0 +1,83 @@
+/* Page background */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6f9; /* soft light grey */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Login Card */
+.login-form {
+    width: 360px;
+    padding: 40px;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Heading */
+.login-form h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+/* Inputs */
+.login-form input {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    background: #f9fafb;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+/* Focus effect */
+.login-form input:focus {
+    border-color: #4b5563;
+    background: #ffffff;
+    outline: none;
+}
+
+/* Button */
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    border-radius: 8px;
+    border: none;
+    background: #4b5563;
+    color: #ffffff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+.login-form button:hover {
+    background: #374151;
+}
+
+/* Bottom text */
+.login-form p {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Link */
+.login-form a {
+    color: #4b5563;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-form a:hover {
+    text-decoration: underline;
+}
